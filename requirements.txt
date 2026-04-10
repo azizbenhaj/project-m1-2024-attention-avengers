@@ -1,0 +1,10 @@
+./_artifacts/gpt_wrapper-0.1.0-py3-none-any.whl
+python_dotenv==1.0.1
+langchain==0.1.16
+langchainhub==0.1.15
+wikipedia==1.4.0
+jupyter==1.0.0
+markdown==3.6
+lipsum==0.1.2  # for testing purposes
+transformers==4.40.1
+torch==2.2.2
